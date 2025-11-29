@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter',Arial, sans-serif;
+    box-sizing: border-box;
+}
+body {
+    background-color: #7b41ea;
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.2) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.2) 1px, transparent 1px);
+    background-size: 226px 226px;
+    background-position: 150px -15px;
+}
+.visually-hidden {
+    visibility: hidden;
+}
+
+.screen-section-1 {
+    width: 2112px;
+    height: 1550px;
+    position: relative;
+}
+.section-1__grid {
+    top:170px;
+    display: grid;
+    position:absolute;
+    width: 2471px;
+    left: -180px;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 42px;
+    justify-content: center;
+}
+.section-1__grid__item {
+    height: 915px;
+    width: 100%;
+}
+.blur-circle {
+    width: 279px;
+    height: 279px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle at center,
+        #D09C79 0%,
+        rgba(208, 156, 121, 1.0) 40%,
+        rgba(208, 156, 121, 0.9) 80%,
+        transparent 100%
+    );
+    filter: blur(170px);
+    position: absolute;
+    top: 117px;
+    left: 1382px;
+    z-index: -1;
+}
+.sticker {
+    width: 290px;
+    height: 290px;
+    position: absolute;
+    top: 620px;
+    left: 1190px;
+    z-index: 1;
+}
+.sticker img {
+    position: absolute;
+    z-index: 1; 
+}
+.sticker__box {
+    display:flex;
+    flex-direction: column;
+    width: 159px;
+    height: 99px;
+    position:absolute;
+    text-align: center;
+    top: 30%;
+    left: 17%;
+    z-index: 2;
+}
+.sticker__count {
+    font-weight: 700;
+    font-style: bold;
+    font-size: 50px;
+    color: black;
+    letter-spacing: 0px;
+}
+.sticker__signature {
+    font-weight: 600;
+    font-size: 19px;
+    color:black;
+    letter-spacing: 0px;
+}
+.description-block-1 {
+    display:flex;
+    flex-direction: column;
+    width: 752px;
+    height: 192px;
+    position:absolute;
+    top: 1227px;
+    left: 130px;
+    font-weight: 600;
+    font-size: 96px;
+    color:white;
+    letter-spacing: 0px;
+}
+.description-block-2 {
+    display:flex;
+    flex-direction: column;
+    width: 535px;
+    height: 171px;
+    position:absolute;
+    top: 1237px;
+    left: 1433px;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 57px;
+    color: #DADADA;
+    letter-spacing: 0px;
+}
+.screen-section-2 {
+    width: 2112px;
+    height: 1550px;
+    position: relative; 
+}
+.screen-section-2 .blur-circle {
+    width: 279px;
+    height: 279px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle at center,
+        #D09C79 0%,
+        rgba(208, 156, 121, 1.0) 40%,
+        rgba(208, 156, 121, 0.9) 80%,
+        transparent 100%
+    );
+    filter: blur(170px);
+    position: absolute;
+    top: 117px;
+    left: 1382px;
+    z-index: -1;
+}
+.screen-section-2 .description-block-1 {
+    display:flex;
+    flex-direction: column;
+    width: 611px;
+    height: 156px;
+    position:absolute;
+    top: 90px;
+    left: 130px;
+    gap:24px;
+    
+}
+.pre-made__block {
+    width: 590px;
+    height: 58px;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 48px;
+    line-height: 58px;
+    color:white;
+    letter-spacing: 0px;
+}
+.pre-made__description {
+    width: 611px;
+    height: 74px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 37px;
+    color:white;
+    letter-spacing: 0px;
+}
+.button {
+    display: flex;
+    justify-content: center;
+    width:210px;
+    height:69px;
+    position:absolute;
+    top: 134px;
+    left: 1760px;
+    border-radius: 10px;
+    padding: 20px 40px;
+    gap:10px;
+    background-color: white;
+    color:#7d44ea;
+    font-weight: 400;
+    font-size: 24px;
+    letter-spacing: 0px;
+}
+.button:hover {
+    background-color: #DADADA;
+    cursor: pointer;
+}
+.section-2__grid-1 {
+    display:grid;
+    grid-template-columns: 1095px 327px 1095px;
+    column-gap:32px;
+    position:absolute;
+    top:349px;
+    left:110px;
+    width:2583px;
+    height:655px;
+    justify-content: center;
+}
+.section-2__grid-2 {
+    display:grid;
+    grid-template-columns: 327px 1095px 327px 1095px;
+    column-gap:32px;
+    position:absolute;
+    top:1037px;
+    left:40px;
+    width:2944px;
+    height:655px;
+    justify-content: center;
+}
+.section-2__grid__item {
+    border-radius: 40px;
+    overflow: hidden;
+    position: relative;
+}
+
+.vertical {
+    height:655px;
+}
+.horizontal {
+    position:absolute;
+    top: -220px;
+    left: -110px; 
+    
+}
+.screen-section-3 {
+    width: 2112px;
+    height: 1900px;
+    position: relative;
+}
+.screen-section-3 .blur-circle {
+    width: 279px;
+    height: 279px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle at center,
+        #D09C79 0%,
+        rgba(208, 156, 121, 1.0) 40%,
+        rgba(208, 156, 121, 0.9) 80%,
+        transparent 100%
+    );
+    filter: blur(170px);
+    position: absolute;
+    top: 117px;
+    left: 1382px;
+    z-index: -1;
+}
+.image-container {
+    display: flex;
+    justify-content: center;
+}
+.laptop-image {
+    position: absolute;
+    z-index: 1;
+    left:0;
+}
+.Binance-Icon {
+    position: absolute;
+    z-index: 2;
+    top: 221px;
+    left:176px;
+}
+.Bitcoin-Icon {
+    position: absolute;
+    z-index: 2;
+    top: 801px;
+    left:750px;
+}
+.background-image {
+    position: absolute;
+    top: 1014px;
+    left: 894px;
+    z-index: 0;
+}
+.thx-element {
+    position: relative;
+    width: 818px;
+    height: 818px;
+    background-color: #a381e3;
+    top: 221px;
+    left: 981px;
+    z-index: -3; 
+    border-radius: 50%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.thx-block {
+    position: absolute;
+    width: 768px;
+    height: 768px;
+    background-color: #6831ce;
+    z-index: -2; 
+    border-radius: 50%;
+    gap:24px;
+}
+.thx-block__text {
+    position: absolute;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 96px;
+    letter-spacing: 0px;
+    rotate: -7grad;
+    color:white;
+    text-align: center;
+    top:240px;
+    left: 0px;
+}
+.thx-block__logo {
+    position: absolute;
+    top:480px;
+    left: 200px;
+    rotate: 1grad;
+}
